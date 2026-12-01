@@ -47,7 +47,7 @@ nav_order: 4
 </style>
 
 <div class="phd-banner" markdown="1">
-**PhD studentship coming soon!** A fully funded PhD studentship (fees and stipend, for UK home-fee students) on simulating chemical dynamics on quantum computers will be advertised shortly. If you're interested, [send an email](mailto:dilhan.manawadu@liverpool.ac.uk).
+**PhD studentship now open!** A funded PhD studentship on [hybrid quantum-classical algorithms for nonadiabatic molecular dynamics on quantum computers](https://www.findaphd.com/phds/project/hybrid-quantum-classical-algorithms-for-nonadiabatic-molecular-dynamics-on-quantum-computers/?p203644). Apply by 31 January 2027. For informal enquiries, [send an email](mailto:dilhan.manawadu@liverpool.ac.uk).
 </div>
 
 {% include figure.liquid path="assets/img/xkcd/good_science.png" class="img-fluid" alt="xkcd comic Good Science. A teacher runs a regression on all the factors people say make good science, and finds the two most crucial ingredients are genuine curiosity about the answer to a question, and ammonium hydroxide. A student asks why ammonia scored so high and how it even got on the list; the teacher replies: and now you are doing good science!" caption="<em>If you think curiosity without rigor is bad, you should see rigor without curiosity.</em><br><a href='https://xkcd.com/3101/'>xkcd #3101</a> by Randall Munroe, <a href='https://creativecommons.org/licenses/by-nc/2.5/'>CC BY-NC 2.5</a>" %}
@@ -57,6 +57,14 @@ Our research sits between chemistry, physics and computer science, and we welcom
 [PhD students](#phd-students) · [MChem and master's students](#mchem-and-masters-students) · [Postdocs and fellowships](#postdocs-and-fellowships) · [Not sure if you're in the right place?](#not-sure-if-youre-in-the-right-place)
 
 #### PhD students
+
+##### Open position: Hybrid quantum-classical algorithms for nonadiabatic molecular dynamics
+
+Understanding how molecules interact with light is an important chemical problem, behind processes from how plants harvest energy to how efficient solar cells are designed. The complex interactions that occur when excess energy is added to a molecule make this exactly the type of problem quantum computers are expected to be good at solving. In this funded PhD project, you will develop hybrid quantum-classical algorithms to simulate these dynamics, working with a team of scientists across industry and academia.
+
+[Read the full advert and apply](https://www.findaphd.com/phds/project/hybrid-quantum-classical-algorithms-for-nonadiabatic-molecular-dynamics-on-quantum-computers/?p203644) by **31 January 2027**. For informal enquiries, [email me](mailto:dilhan.manawadu@liverpool.ac.uk).
+
+##### Other routes
 
 Funded positions will be announced on the [News](/news/) page. PhDs at Liverpool are usually funded through [Centres for Doctoral Training (CDTs) and Doctoral Training Partnerships (DTPs)](https://www.liverpool.ac.uk/doctoral-training/). Good fits for our research are:
 
