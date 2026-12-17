@@ -1,0 +1,36 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[>={Stealth[length=4mm,width=3mm]},line width=0.9pt]
+
+  % axes
+  \draw[red,line width=1.1pt,->] (0,0) -- (0,6.2);
+  \draw[red,line width=1.1pt,->] (0,0) -- (10.6,0);
+  \node[red!0] at (0,0) {};
+  \node[rotate=90,anchor=south] at (-0.45,3.1) {\large Energy};
+  \node[anchor=north] at (5.3,-0.35) {\large time};
+
+  % photoexcitation arrow
+  \draw[->,black,line width=1.1pt] (2.3,0) -- (2.3,3.72);
+  \node[anchor=east] at (2.15,1.85) {\large $\hat{\mu}$};
+
+  % internal conversion curve
+  \draw[blue,line width=1.1pt] (3.45,4.25) .. controls (5.0,4.1) and (5.2,2.35) .. (6.75,2.05);
+
+  % bright state
+  \draw[fill=yellow,draw=black] (2.3,4.4) ellipse (1.25 and 0.68);
+  \node at (2.3,4.4) {\large $+\;\;-$};
+  \node[anchor=south] at (2.3,5.35) {\large $1^1B_u^+$};
+
+  % dark state box
+  \draw[black] (6.75,1.42) rectangle (10.3,2.68);
+  \draw[fill=yellow,draw=black] (7.72,2.05) ellipse (0.8 and 0.44);
+  \node at (7.72,2.05) {$+\;\,-$};
+  \node at (8.68,2.05) {$+$};
+  \draw[fill=green,draw=black] (9.5,2.05) ellipse (0.72 and 0.44);
+  \node at (9.5,2.05) {$\uparrow\uparrow\;\;\downarrow\downarrow$};
+  \node[anchor=south] at (8.5,2.95) {\large $2^1A_g^-$};
+
+\end{tikzpicture}
+\end{document}
